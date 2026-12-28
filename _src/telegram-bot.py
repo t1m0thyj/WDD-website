@@ -223,8 +223,8 @@ class MyClient():
 
         if errors:
             lines.append(f"{EMOJI_REJECTED} *Theme Rejected*")
-            lines.append(f"{len(errors)} check\(s\) failed for *{escape_md(theme_name)}*")
-            lines.extend(f"\- {escape_md(error)}" for error in errors)
+            lines.append(f"{len(errors)} check\\(s\\) failed for *{escape_md(theme_name)}*")
+            lines.extend(f"\\- {escape_md(error)}" for error in errors)
         else:
             lines.append(f"{EMOJI_APPROVED} *Theme Approved*")
             lines.append(f"Check email for *{escape_md(theme_name)}*")
